@@ -1,0 +1,12 @@
+{
+  "terminal.integrated.env.windows": {
+    "PATH": "${env:LOCALAPPDATA}\\Programs\\node-v24.21.0-x64\\node-v24.21.0-win-x64;${env:PATH}"
+  },
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (npm enabled)": {
+      "source": "PowerShell",
+      "args": ["-NoExit", "-ExecutionPolicy", "Bypass"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (npm enabled)"
+}
